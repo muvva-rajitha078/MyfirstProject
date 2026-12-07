@@ -1,0 +1,1131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+
+  <meta name="description" content="Portfolio of Muvva Rajitha, Computer Science student and Python Developer interested in software development, cloud computing and DevOps.">
+
+  <title>Muvva Rajitha | Software Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANIMATED BACKGROUND -->
+  <div class="background-scene">
+    <div class="star-layer"></div>
+    <div class="cloud cloud-a"></div>
+    <div class="cloud cloud-b"></div>
+    <div class="cloud cloud-c"></div>
+    <div class="cloud cloud-d"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+  </div>
+
+  <div class="page-progress" id="pageProgress"></div>
+
+  <!-- NAVIGATION -->
+  <header class="header" id="header">
+    <a href="#home" class="brand">
+      <span class="brand-mark">MR</span>
+      <span class="brand-name">RAJITHA<span>.</span></span>
+    </a>
+
+    <button class="menu-button" id="menuButton" aria-label="Open navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#expertise" class="nav-link">Expertise</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#certifications" class="nav-link">Certificates</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-cta">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 01. HERO -->
+    <section class="hero section" id="home">
+
+      <div class="hero-copy reveal">
+        <div class="status-pill">
+          <span class="status-indicator"></span>
+          COMPUTER SCIENCE & ENGINEERING
+        </div>
+
+        <p class="hero-overline">HELLO, WORLD! I'M</p>
+
+        <h1>
+          Muvva
+          <span class="gradient-text">Rajitha.</span>
+        </h1>
+
+        <div class="hero-profession">
+          <span class="profession-prefix">I work with</span>
+          <span id="typedRole">Python Development</span>
+          <span class="cursor">|</span>
+        </div>
+
+        <p class="hero-description">
+          I am a Computer Science and Engineering student with practical
+          experience in Python development and an interest in building
+          useful software applications, exploring cloud technologies,
+          and continuously improving my technical capabilities.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">
+            Explore My Projects <span>↗</span>
+          </a>
+
+          <a href="#about" class="button button-secondary">
+            Discover My Journey
+          </a>
+        </div>
+
+        <div class="hero-links">
+          <a href="mailto:rajithamuvva986@gmail.com">Email ↗</a>
+          <span class="link-separator"></span>
+          <a href="#experience">Experience ↗</a>
+          <span class="link-separator"></span>
+          <a href="#certifications">Certifications ↗</a>
+        </div>
+
+        <div class="hero-location">
+          <span>⌖</span>
+          <span>India</span>
+          <span class="location-divider">/</span>
+          <span>Available for professional connections</span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-orbit orbit-large"></div>
+        <div class="hero-orbit orbit-small"></div>
+
+        <div class="hero-photo-frame">
+          <div class="hero-photo">
+            <img
+              src="port-img.jpg"
+              alt="Portrait of Muvva Rajitha"
+              onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';"
+            >
+
+            <div class="photo-fallback" id="photoFallback">
+              <strong>MR</strong>
+              <span>ADD YOUR PHOTO</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-label orbit-label-one">
+          <span>01</span> PYTHON
+        </div>
+
+        <div class="orbit-label orbit-label-two">
+          <span>02</span> CLOUD
+        </div>
+
+        <div class="floating-info floating-python">
+          <span class="floating-symbol">Py</span>
+          <div>
+            <strong>Python</strong>
+            <small>Application Development</small>
+          </div>
+        </div>
+
+        <div class="floating-info floating-cloud">
+          <span class="floating-symbol">☁</span>
+          <div>
+            <strong>AWS & DevOps</strong>
+            <small>Cloud Technology</small>
+          </div>
+        </div>
+
+        <div class="hero-art-caption">LEARN. BUILD. IMPROVE.</div>
+      </div>
+
+      <a href="#overview" class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+      </a>
+
+    </section>
+
+
+    <!-- 02. QUICK OVERVIEW -->
+    <section class="overview section" id="overview">
+
+      <div class="overview-heading reveal">
+        <span class="section-kicker">A QUICK INTRODUCTION</span>
+        <h2>My journey in <span>numbers.</span></h2>
+      </div>
+
+      <div class="overview-grid">
+
+        <article class="overview-card reveal">
+          <span class="overview-number">01</span>
+          <span class="overview-icon">🎓</span>
+          <strong>9.6</strong>
+          <h3>Diploma CGPA</h3>
+          <p>Computer Science and Engineering</p>
+        </article>
+
+        <article class="overview-card reveal">
+          <span class="overview-number">02</span>
+          <span class="overview-icon">💻</span>
+          <strong>6 Months</strong>
+          <h3>Developer Experience</h3>
+          <p>Jr. Python Developer experience</p>
+        </article>
+
+        <article class="overview-card reveal">
+          <span class="overview-number">03</span>
+          <span class="overview-icon">☁</span>
+          <strong>6 Months</strong>
+          <h3>Industrial Training</h3>
+          <p>AWS and DevOps training</p>
+        </article>
+
+        <article class="overview-card reveal">
+          <span class="overview-number">04</span>
+          <span class="overview-icon">🚀</span>
+          <strong>4</strong>
+          <h3>Featured Projects</h3>
+          <p>Software and cloud-related projects</p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 03. PROFESSIONAL SUMMARY -->
+    <section class="section about-section" id="about">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">ABOUT ME</span>
+        <h2>Beyond the code, <span>there's a journey.</span></h2>
+        <p>My academic background, technical interests and professional direction.</p>
+      </div>
+
+      <div class="about-layout">
+
+        <div class="about-main glass-panel reveal">
+
+          <span class="small-label">WHO I AM</span>
+
+          <h3>
+            A developer in progress,
+            <span>driven by curiosity.</span>
+          </h3>
+
+          <p>
+            My name is Muvva Rajitha. I am pursuing a Bachelor of Technology
+            in Computer Science and Engineering at Madanapalle Institute
+            of Technology and Science.
+          </p>
+
+          <p>
+            I completed my Diploma in Computer Science and Engineering
+            with a CGPA of 9.6. My academic journey helped me develop an
+            interest in programming, software development and technology.
+          </p>
+
+          <p>
+            I have six months of experience as a Junior Python Developer
+            at Invent Artificial, Hyderabad, where I worked with Python
+            application development, Django, Flask and REST APIs, along
+            with testing, code reviews and team collaboration.
+          </p>
+
+          <p>
+            I have also completed six months of AWS and DevOps industrial
+            training, where I explored cloud services, deployment concepts,
+            DevOps tools and CI/CD fundamentals.
+          </p>
+
+          <p>
+            I enjoy learning how software systems work, understanding
+            technical problems and applying my knowledge through practical
+            projects. I aim to keep strengthening my foundations while
+            exploring modern software and cloud technologies.
+          </p>
+
+          <div class="personality-tags">
+            <span>Curious Learner</span>
+            <span>Problem Solving</span>
+            <span>Technology Enthusiast</span>
+            <span>Continuous Improvement</span>
+          </div>
+        </div>
+
+        <aside class="about-side">
+
+          <div class="side-card glass-panel reveal">
+            <span class="side-icon">🎯</span>
+            <span class="small-label">MY FOCUS</span>
+            <h3>Building practical skills</h3>
+            <p>Developing software, understanding systems and learning through implementation.</p>
+          </div>
+
+          <div class="side-card glass-panel reveal">
+            <span class="side-icon">🧩</span>
+            <span class="small-label">MY APPROACH</span>
+            <h3>Understand before building</h3>
+            <p>Breaking problems into smaller parts and improving solutions step by step.</p>
+          </div>
+
+          <div class="side-card glass-panel reveal">
+            <span class="side-icon">🌱</span>
+            <span class="small-label">MY MINDSET</span>
+            <h3>Keep learning</h3>
+            <p>Staying open to new technologies, feedback and opportunities to grow.</p>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+
+    <!-- 04. TECHNICAL EXPERTISE -->
+    <section class="section expertise-section" id="expertise">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">TECHNICAL EXPERTISE</span>
+        <h2>My technical <span>toolkit.</span></h2>
+        <p>Languages, frameworks and technologies included in my learning and development journey.</p>
+      </div>
+
+      <div class="expertise-grid">
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">⌨</span>
+            <span class="expertise-index">01</span>
+          </div>
+          <h3>Programming Languages</h3>
+          <p>Programming foundations and application development.</p>
+          <div class="technology-list">
+            <span>Python</span>
+            <span>Java</span>
+          </div>
+        </article>
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">🌐</span>
+            <span class="expertise-index">02</span>
+          </div>
+          <h3>Web Technologies</h3>
+          <p>Building web interfaces and understanding application structure.</p>
+          <div class="technology-list">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+        </article>
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">⚙</span>
+            <span class="expertise-index">03</span>
+          </div>
+          <h3>Backend Development</h3>
+          <p>Working with Python frameworks and application interfaces.</p>
+          <div class="technology-list">
+            <span>Django</span>
+            <span>Flask</span>
+            <span>REST APIs</span>
+          </div>
+        </article>
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">🗄</span>
+            <span class="expertise-index">04</span>
+          </div>
+          <h3>Database Technologies</h3>
+          <p>Database concepts and relational data management.</p>
+          <div class="technology-list">
+            <span>MySQL</span>
+            <span>SQL</span>
+          </div>
+        </article>
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">☁</span>
+            <span class="expertise-index">05</span>
+          </div>
+          <h3>Cloud Computing</h3>
+          <p>Cloud infrastructure and deployment concepts.</p>
+          <div class="technology-list">
+            <span>AWS</span>
+            <span>EC2</span>
+            <span>S3</span>
+          </div>
+        </article>
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">🔄</span>
+            <span class="expertise-index">06</span>
+          </div>
+          <h3>DevOps Fundamentals</h3>
+          <p>Learning software delivery workflows and automation concepts.</p>
+          <div class="technology-list">
+            <span>CI/CD Basics</span>
+            <span>Deployment</span>
+            <span>DevOps Tools</span>
+          </div>
+        </article>
+
+        <article class="expertise-card glass-panel reveal">
+          <div class="expertise-heading">
+            <span class="expertise-icon">🖥</span>
+            <span class="expertise-index">07</span>
+          </div>
+          <h3>Operating Systems</h3>
+          <p>Working across commonly used desktop operating systems.</p>
+          <div class="technology-list">
+            <span>Windows</span>
+            <span>Linux</span>
+          </div>
+        </article>
+
+        <article class="expertise-card expertise-note glass-panel reveal">
+          <span class="expertise-icon">＋</span>
+          <h3>Always expanding</h3>
+          <p>
+            My toolkit continues to grow through coursework, practical
+            development, industrial training and independent learning.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 05. PROFESSIONAL EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">PROFESSIONAL EXPERIENCE</span>
+        <h2>Where learning meets <span>practice.</span></h2>
+        <p>My professional exposure and practical training.</p>
+      </div>
+
+      <div class="experience-timeline">
+
+        <article class="experience-entry reveal">
+          <div class="timeline-point"></div>
+
+          <div class="experience-card glass-panel">
+
+            <div class="experience-meta">
+              <span class="experience-category">WORK EXPERIENCE</span>
+              <span class="experience-period">6 MONTHS</span>
+            </div>
+
+            <h3>Junior Python Developer</h3>
+            <h4>Invent Artificial · Hyderabad</h4>
+
+            <p class="experience-summary">
+              Practical experience in Python application development
+              and backend web technologies.
+            </p>
+
+            <div class="responsibility-block">
+              <h5>Areas of involvement</h5>
+              <ul>
+                <li>Python application development.</li>
+                <li>Working with Django and Flask frameworks.</li>
+                <li>Working with REST API concepts and implementation.</li>
+                <li>Participating in software testing and code reviews.</li>
+                <li>Collaborating with team members on development tasks.</li>
+              </ul>
+            </div>
+
+            <div class="experience-tech">
+              <span>Python</span>
+              <span>Django</span>
+              <span>Flask</span>
+              <span>REST APIs</span>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="experience-entry reveal">
+          <div class="timeline-point"></div>
+
+          <div class="experience-card glass-panel">
+
+            <div class="experience-meta">
+              <span class="experience-category">INDUSTRIAL TRAINING</span>
+              <span class="experience-period">6 MONTHS</span>
+            </div>
+
+            <h3>AWS & DevOps Industrial Training</h3>
+            <h4>Cloud Computing and DevOps</h4>
+
+            <p class="experience-summary">
+              Structured technical training focused on cloud infrastructure,
+              deployment concepts and DevOps fundamentals.
+            </p>
+
+            <div class="responsibility-block">
+              <h5>Training areas</h5>
+              <ul>
+                <li>Introduction to AWS services and cloud concepts.</li>
+                <li>Understanding cloud infrastructure fundamentals.</li>
+                <li>Learning deployment concepts.</li>
+                <li>Exploring DevOps tools and workflows.</li>
+                <li>Understanding continuous integration and delivery concepts.</li>
+              </ul>
+            </div>
+
+            <div class="experience-tech">
+              <span>AWS</span>
+              <span>Cloud</span>
+              <span>DevOps</span>
+              <span>CI/CD</span>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 06. PROJECT PORTFOLIO -->
+    <section class="section projects-section" id="projects">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">PROJECT PORTFOLIO</span>
+        <h2>Turning concepts into <span>applications.</span></h2>
+        <p>Selected projects demonstrating my interest in software and cloud technologies.</p>
+      </div>
+
+      <div class="project-list">
+
+        <!-- PROJECT 1 -->
+        <article class="project-feature glass-panel reveal">
+
+          <div class="project-visual project-visual-one">
+            <span class="project-visual-icon">☁</span>
+            <span class="visual-caption">CLOUD INFRASTRUCTURE</span>
+            <div class="cloud-visual">
+              <span>EC2</span>
+              <span>S3</span>
+              <span>AWS</span>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>PROJECT 01</span>
+              <span class="project-category">CLOUD COMPUTING</span>
+            </div>
+
+            <h3>AWS EC2 + S3 Cloud Deployment</h3>
+
+            <p>
+              A cloud-focused project exploring the use of AWS compute
+              and storage services for application deployment and
+              cloud infrastructure concepts.
+            </p>
+
+            <div class="project-information">
+              <div>
+                <h4>Project focus</h4>
+                <p>Cloud deployment and infrastructure fundamentals.</p>
+              </div>
+              <div>
+                <h4>Technologies</h4>
+                <p>AWS EC2 · AWS S3</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span>Amazon Web Services</span>
+              <span>Compute</span>
+              <span>Cloud Storage</span>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 2 -->
+        <article class="project-feature glass-panel reveal">
+
+          <div class="project-visual project-visual-two">
+            <span class="project-visual-icon">🐍</span>
+            <span class="visual-caption">PYTHON APPLICATION</span>
+            <div class="code-decoration">
+              <span>def application():</span>
+              <span> &nbsp; return response</span>
+              <span>API · BACKEND · WEB</span>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>PROJECT 02</span>
+              <span class="project-category">WEB DEVELOPMENT</span>
+            </div>
+
+            <h3>Python Web Application</h3>
+
+            <p>
+              A Python-based web application project focused on
+              backend development, web framework concepts and
+              REST API integration.
+            </p>
+
+            <div class="project-information">
+              <div>
+                <h4>Project focus</h4>
+                <p>Backend application development and API concepts.</p>
+              </div>
+              <div>
+                <h4>Technologies</h4>
+                <p>Python · Django · REST APIs</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 3 -->
+        <article class="project-feature glass-panel reveal">
+
+          <div class="project-visual project-visual-three">
+            <span class="project-visual-icon">⚙</span>
+            <span class="visual-caption">AUTOMATED WORKFLOW</span>
+            <div class="pipeline-visual">
+              <span>CODE</span>
+              <i>→</i>
+              <span>BUILD</span>
+              <i>→</i>
+              <span>DEPLOY</span>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>PROJECT 03</span>
+              <span class="project-category">DEVOPS</span>
+            </div>
+
+            <h3>CI/CD Pipeline Setup</h3>
+
+            <p>
+              A DevOps learning project exploring the stages of a
+              continuous integration and continuous delivery workflow,
+              including software build and deployment concepts.
+            </p>
+
+            <div class="project-information">
+              <div>
+                <h4>Project focus</h4>
+                <p>Software delivery workflow and automation concepts.</p>
+              </div>
+              <div>
+                <h4>Technologies</h4>
+                <p>DevOps tools · CI/CD concepts</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span>DevOps</span>
+              <span>CI/CD</span>
+              <span>Deployment</span>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 4 -->
+        <article class="project-feature glass-panel reveal">
+
+          <div class="project-visual project-visual-four">
+            <span class="project-visual-icon">🎟</span>
+            <span class="visual-caption">LIVE WEB APPLICATION</span>
+            <div class="ticket-decoration">
+              <span>YOUR NEXT JOURNEY</span>
+              <strong>TICKET BOOKING</strong>
+              <small>ONLINE APPLICATION</small>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>PROJECT 04</span>
+              <span class="project-category">WEB APPLICATION</span>
+            </div>
+
+            <h3>Ticket Booking Application</h3>
+
+            <p>
+              A deployed ticket booking web application that can be
+              explored through its live website.
+            </p>
+
+            <div class="project-information">
+              <div>
+                <h4>Project focus</h4>
+                <p>Web application development and deployment.</p>
+              </div>
+              <div>
+                <h4>Project status</h4>
+                <p>Live website available</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span>Web Application</span>
+              <span>Live Deployment</span>
+            </div>
+
+            <a
+              class="project-button"
+              href="https://ticket-booking-z2df.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Explore Live Project ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 07. TRAINING -->
+    <section class="section training-section" id="training">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">INDUSTRIAL LEARNING</span>
+        <h2>Learning beyond the <span>classroom.</span></h2>
+        <p>Technical exposure through structured training and practical exploration.</p>
+      </div>
+
+      <div class="training-layout">
+
+        <div class="training-main glass-panel reveal">
+          <div class="training-icon">☁</div>
+          <span class="small-label">SIX-MONTH TRAINING</span>
+
+          <h3>AWS & DevOps Industrial Training</h3>
+
+          <p>
+            An industrial training experience focused on understanding
+            cloud computing and the foundations of DevOps practices.
+            The training helped me explore how cloud infrastructure,
+            application deployment and software delivery concepts
+            fit into modern development workflows.
+          </p>
+
+          <div class="training-topics">
+            <span>AWS Services</span>
+            <span>Cloud Infrastructure</span>
+            <span>Deployment Concepts</span>
+            <span>DevOps Tools</span>
+            <span>CI/CD Fundamentals</span>
+          </div>
+        </div>
+
+        <div class="training-side glass-panel reveal">
+          <span class="small-label">LEARNING OUTLOOK</span>
+          <h3>Connecting development with deployment.</h3>
+          <p>
+            Understanding the broader software lifecycle—from
+            application development to deployment and delivery.
+          </p>
+          <div class="training-symbols">
+            <span>DEVELOP</span>
+            <i>→</i>
+            <span>INTEGRATE</span>
+            <i>→</i>
+            <span>DEPLOY</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 08. CERTIFICATIONS -->
+    <section class="section certifications-section" id="certifications">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">CERTIFICATIONS & ACHIEVEMENTS</span>
+        <h2>Proof of my <span>learning journey.</span></h2>
+        <p>Courses, assessments and recognition from my academic and training journey.</p>
+      </div>
+
+      <div class="certification-grid">
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">☕</div>
+          <div class="certificate-content">
+            <span class="certificate-type">NPTEL</span>
+            <h3>Programming in Java</h3>
+            <p>Certificate score</p>
+            <strong>90%</strong>
+            <a href="java.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">💡</div>
+          <div class="certificate-content">
+            <span class="certificate-type">NPTEL</span>
+            <h3>Understanding Incubation & Entrepreneurship</h3>
+            <p>Certificate score</p>
+            <strong>97%</strong>
+            <a href="uie.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">🎨</div>
+          <div class="certificate-content">
+            <span class="certificate-type">CERTIFICATION</span>
+            <h3>Product Engineering & Design Thinking</h3>
+            <p>Certificate score</p>
+            <strong>86%</strong>
+            <a href="pedt.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">🔐</div>
+          <div class="certificate-content">
+            <span class="certificate-type">CERTIFICATION</span>
+            <h3>Privacy and Security in Online Social Media</h3>
+            <p>Certificate score</p>
+            <strong>73%</strong>
+            <a href="psom.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">📊</div>
+          <div class="certificate-content">
+            <span class="certificate-type">NPTEL</span>
+            <h3>Big Data Computing</h3>
+            <p>Certificate score</p>
+            <strong>73%</strong>
+            <a href="bigdata.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">📥</div>
+          <div class="certificate-content">
+            <span class="certificate-type">CERTIFICATION</span>
+            <h3>Acquiring Data</h3>
+            <p>Certificate score</p>
+            <strong>97%</strong>
+            <a href="acquiring.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">🎮</div>
+          <div class="certificate-content">
+            <span class="certificate-type">SKILL DEVELOPMENT CORPORATION</span>
+            <h3>Gaming Design Using Buildbox</h3>
+            <p>Training certificate</p>
+            <a href="skill.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">🗃</div>
+          <div class="certificate-content">
+            <span class="certificate-type">CERTIFICATE OF ACCOMPLISHMENT</span>
+            <h3>SQL Basic</h3>
+            <p>Database learning</p>
+            <a href="accomplishment.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">☁</div>
+          <div class="certificate-content">
+            <span class="certificate-type">INDUSTRIAL TRAINING</span>
+            <h3>AWS & DevOps</h3>
+            <p>Six-month training</p>
+            <a href="visit.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">🌟</div>
+          <div class="certificate-content">
+            <span class="certificate-type">RECOGNITION</span>
+            <h3>Certificate of Appreciation</h3>
+            <p>Recognition certificate</p>
+            <a href="visit.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+        <article class="certificate-card glass-panel reveal">
+          <div class="certificate-symbol">🏆</div>
+          <div class="certificate-content">
+            <span class="certificate-type">RECOGNITION</span>
+            <h3>Professional Excellence</h3>
+            <p>Achievement certificate</p>
+            <a href="accomplishment.jpeg" target="_blank">View certificate ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 09. EDUCATION -->
+    <section class="section education-section" id="education">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">ACADEMIC BACKGROUND</span>
+        <h2>The foundation of my <span>journey.</span></h2>
+      </div>
+
+      <div class="education-timeline">
+
+        <article class="education-item glass-panel reveal">
+          <div class="education-symbol">🎓</div>
+          <div class="education-content">
+            <span class="small-label">CURRENTLY PURSUING</span>
+            <h3>Bachelor of Technology</h3>
+            <h4>Computer Science and Engineering</h4>
+            <p>Madanapalle Institute of Technology and Science</p>
+            <span class="education-status">Undergraduate Education</span>
+          </div>
+        </article>
+
+        <article class="education-item glass-panel reveal">
+          <div class="education-symbol">📘</div>
+          <div class="education-content">
+            <span class="small-label">COMPLETED</span>
+            <h3>Diploma</h3>
+            <h4>Computer Science and Engineering</h4>
+            <p>Academic achievement: CGPA 9.6</p>
+            <span class="education-status">Diploma Education</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 10. INDUSTRIAL VISIT -->
+    <section class="section visit-section" id="industrial-visit">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">INDUSTRY EXPOSURE</span>
+        <h2>Exploring technology <span>in practice.</span></h2>
+        <p>Learning beyond academic environments.</p>
+      </div>
+
+      <div class="visit-card glass-panel reveal">
+
+        <div class="visit-image">
+          <img
+            src="assets/images/industrial-visit.jpg"
+            alt="Industrial visit at Rajiv Gandhi Memorial Telecom Training Center"
+            onerror="this.style.display='none';document.getElementById('visitFallback').style.display='grid';"
+          >
+          <div class="visit-fallback" id="visitFallback">
+            <span>INDUSTRIAL VISIT</span>
+            <strong>CHENNAI</strong>
+          </div>
+        </div>
+
+        <div class="visit-content">
+          <span class="small-label">INDUSTRIAL VISIT</span>
+          <h3>Rajiv Gandhi Memorial Telecom Training Center</h3>
+          <p class="visit-location">Chennai, India</p>
+          <p>
+            An industrial visit experience that provided an opportunity
+            to explore a professional telecom training environment
+            and gain exposure beyond classroom learning.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 11. DEVELOPMENT APPROACH -->
+    <section class="section approach-section" id="approach">
+
+      <div class="section-heading reveal">
+        <span class="section-kicker">HOW I APPROACH DEVELOPMENT</span>
+        <h2>From an idea to a <span>working solution.</span></h2>
+        <p>A structured approach to learning and working through development tasks.</p>
+      </div>
+
+      <div class="approach-grid">
+
+        <article class="approach-card reveal">
+          <span>01</span>
+          <div class="approach-icon">🔍</div>
+          <h3>Understand</h3>
+          <p>Identify the problem, understand requirements and explore the concepts involved.</p>
+        </article>
+
+        <article class="approach-card reveal">
+          <span>02</span>
+          <div class="approach-icon">🧠</div>
+          <h3>Plan</h3>
+          <p>Break the task into smaller parts and consider an appropriate technical approach.</p>
+        </article>
+
+        <article class="approach-card reveal">
+          <span>03</span>
+          <div class="approach-icon">💻</div>
+          <h3>Develop</h3>
+          <p>Apply programming knowledge and build the required functionality.</p>
+        </article>
+
+        <article class="approach-card reveal">
+          <span>04</span>
+          <div class="approach-icon">🧪</div>
+          <h3>Review</h3>
+          <p>Test the work, examine errors and make improvements where needed.</p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- 12. CAREER INTERESTS -->
+    <section class="section interests-section" id="interests">
+
+      <div class="interest-panel glass-panel reveal">
+
+        <div class="interest-copy">
+          <span class="section-kicker">LOOKING AHEAD</span>
+          <h2>Technology is a journey of <span>constant discovery.</span></h2>
+          <p>
+            I am interested in strengthening my software development
+            foundations and exploring how cloud platforms, backend
+            systems and modern engineering practices support real-world
+            applications.
+          </p>
+        </div>
+
+        <div class="interest-list">
+          <div><span>01</span> Backend Development</div>
+          <div><span>02</span> Cloud Computing</div>
+          <div><span>03</span> Software Engineering</div>
+          <div><span>04</span> DevOps Fundamentals</div>
+          <div><span>05</span> Continuous Learning</div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 13. CONTACT -->
+    <section class="section contact-section" id="contact">
+
+      <div class="contact-panel glass-panel reveal">
+
+        <span class="section-kicker">LET'S CONNECT</span>
+
+        <h2>Have a project or an idea?<br>
+          <span>Let's start a conversation.</span>
+        </h2>
+
+        <p>
+          I welcome professional connections, opportunities to learn,
+          and conversations about software development and technology.
+        </p>
+
+        <a href="mailto:rajithamuvva986@gmail.com" class="button button-primary contact-button">
+          Contact Me <span>↗</span>
+        </a>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <span class="contact-detail-icon">✉</span>
+            <div>
+              <small>EMAIL</small>
+              <a href="mailto:rajithamuvva986@gmail.com">
+                rajithamuvva986@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-detail-icon">⌘</span>
+            <div>
+              <small>GITHUB</small>
+              <a href="#contact">Add your GitHub profile link</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="#home" class="brand footer-brand">
+      <span class="brand-mark">MR</span>
+      <span class="brand-name">RAJITHA<span>.</span></span>
+    </a>
+
+    <p>Designed with curiosity. Developed with code.</p>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <small>© <span id="currentYear"></span> Muvva Rajitha. All rights reserved.</small>
+
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
